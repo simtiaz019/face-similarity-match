@@ -1,0 +1,13 @@
+{
+  "openai_api_key": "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",
+  "openai_model": "gpt-4o-mini",
+  "gemini_api_key": "AIzaSyApGGKhH6KxgHLkcH4AlHUNufInTPxDm3w",
+  "gemini_model": "gemini-1.5-flash-latest",
+  "zai_api_key": "",
+  "zai_model": "glm-4v-plus",
+  "deepseek_api_key": "sk-54bbf4ccebdd449cbf56ea88ba69c3e2",
+  "deepseek_model": "deepseek-chat",
+  "luxand_api_token": "dfcd07d6211f4c62be504a2639a4f37c",
+  "dlib_shape_predictor": "models/shape_predictor_68_face_landmarks.dat",
+  "dlib_face_rec_model": "models/dlib_face_recognition_resnet_model_v1.dat"
+}

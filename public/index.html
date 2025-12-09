@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Face Similarity Lab</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <main class="shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Face Similarity Lab</p>
+          <h1>Match a base image against a testing image</h1>
+          <p class="lede">
+            Paste or upload your base photo, add a testing photo, then run matching across cloud and local models.
+            Previews stay aligned for easy visual checks.
+          </p>
+        </div>
+        <div class="badge">Cloud + Local</div>
+      </header>
+
+      <section class="panel workspace">
+        <div class="input-layout">
+          <div class="card column">
+            <div class="card-head">
+              <h3>Base Image</h3>
+              <p class="helper">Paste base64 or choose a file</p>
+            </div>
+            <label for="base64Input" class="label">Base64 image string</label>
+            <textarea id="base64Input" placeholder="Paste data:image/... or raw base64" spellcheck="false"></textarea>
+            <label class="label tiny" for="baseFileInput">Or pick a file</label>
+            <label class="upload-box" for="baseFileInput">
+              <div>
+                <p class="upload-title">Drop or pick a file</p>
+                <p class="upload-sub">PNG / JPG • under 5MB</p>
+              </div>
+              <input id="baseFileInput" type="file" accept="image/*" />
+            </label>
+            <div class="preview-card">
+              <p class="label tiny">Preview</p>
+              <div class="image-frame">
+                <img id="basePreview" alt="Base preview" />
+                <p class="placeholder">Awaiting base image…</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card column">
+          <div class="card-head">
+            <h3>Testing Image</h3>
+            <p class="helper">Paste base64 or upload the recent photo</p>
+          </div>
+          <label class="label" for="testBase64Input">Base64 image string</label>
+          <textarea id="testBase64Input" placeholder="Paste data:image/... or raw base64" spellcheck="false"></textarea>
+
+          <label class="label">Upload image</label>
+          <label class="upload-box" for="fileInput">
+            <div>
+              <p class="upload-title">Drop or pick a file</p>
+              <p class="upload-sub">PNG / JPG • under 5MB</p>
+            </div>
+            <input id="fileInput" type="file" accept="image/*" />
+          </label>
+            <div class="preview-card">
+              <p class="label tiny">Preview</p>
+              <div class="image-frame">
+                <img id="uploadPreview" alt="Uploaded preview" />
+                <p class="placeholder">No file selected yet…</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="panel stacked-actions">
+        <div class="stacked-actions-header">
+          <div>
+            <p class="eyebrow">Run Match</p>
+            <h2>Scores appear vertically below</h2>
+          </div>
+          <div class="action-controls">
+            <button id="matchBtn">Start matching</button>
+            <div id="status" class="status">Idle</div>
+          </div>
+        </div>
+        <p class="helper">API keys live on the server; missing keys fall back to deterministic mocks.</p>
+        <div id="results" class="results-grid"></div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
