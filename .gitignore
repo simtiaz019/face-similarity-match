@@ -6,7 +6,8 @@ __pycache__/
 venv/
 .venv/
 
+# Local config with secrets
+config.json
+
 # macOS cruft
 .DS_Store
-
-config.json
