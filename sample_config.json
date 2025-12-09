@@ -1,0 +1,13 @@
+{
+  "openai_api_key": "",
+  "openai_model": "gpt-4o-mini",
+  "gemini_api_key": "",
+  "gemini_model": "gemini-1.5-flash-latest",
+  "zai_api_key": "",
+  "zai_model": "glm-4v-plus",
+  "deepseek_api_key": "",
+  "deepseek_model": "deepseek-chat",
+  "luxand_api_token": "",
+  "dlib_shape_predictor": "models/shape_predictor_68_face_landmarks.dat",
+  "dlib_face_rec_model": "models/dlib_face_recognition_resnet_model_v1.dat"
+}

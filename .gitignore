@@ -8,3 +8,5 @@ venv/
 
 # macOS cruft
 .DS_Store
+
+.config.json
